@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Search — AQUAÉ</title>
+  <meta name="description" content="Search AQUAÉ products, journal articles, and pages.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/components2.css">
+  <link rel="stylesheet" href="assets/css/style2.css">
+  <link rel="stylesheet" href="assets/css/style3.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+  <link rel="stylesheet" href="assets/css/pages2.css">
+  <link rel="stylesheet" href="assets/css/pages3.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+  <div class="announcement-bar"><div class="container"><div class="announcement-bar-left"><span><i class="fa-solid fa-droplet" style="margin-right:8px; color:var(--aqua-light);"></i>Complimentary delivery on orders over ₹50</span></div><div class="announcement-bar-right"><span>Pure. Natural. Refined.</span><a href="products.html">Shop the collection</a></div></div></div>
+  <header class="site-header"><div class="container"><div class="header-inner">
+    <a class="brand" href="index.html" aria-label="AQUAÉ home"><svg class="brand-mark" viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M24 4C24 4 10 20.5 10 29.5C10 37.5081 16.268 44 24 44C31.732 44 38 37.5081 38 29.5C38 20.5 24 4 24 4Z" stroke="currentColor" stroke-width="1.8"/><path d="M24 18C24 18 17 27.2 17 32C17 36.2 20.134 39.5 24 39.5C27.866 39.5 31 36.2 31 32C31 27.2 24 18 24 18Z" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-width="1.2"/></svg><div class="brand-text"><span class="brand-name">AQUAÉ</span><span class="brand-tagline">Natural Mineral Water</span></div></a>
+    <nav class="main-nav" aria-label="Primary navigation"><ul class="nav-list"><li><a href="index.html">Home</a></li><li class="nav-dropdown"><button type="button" class="nav-dropdown-toggle" aria-expanded="false" aria-haspopup="true">Shop <i class="fa-solid fa-chevron-down"></i></button><div class="dropdown-menu" role="menu"><a href="products.html">All Products</a><a href="products.html?category=still">Still Water</a><a href="products.html?category=sparkling">Sparkling Water</a><a href="products.html?category=glass">Glass Editions</a><a href="products.html?category=gifts">Gift Sets</a></div></li><li><a href="about.html">Our Story</a></li><li><a href="blog.html">Journal</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
+    <div class="header-actions"><button class="icon-btn js-search-trigger" aria-label="Open search"><i class="fa-solid fa-magnifying-glass"></i></button><a class="icon-btn hide-mobile" href="wishlist.html" aria-label="Wishlist"><i class="fa-regular fa-heart"></i><span class="badge-count js-wishlist-count" data-count="0">0</span></a><a class="icon-btn" href="cart.html" aria-label="Cart"><i class="fa-solid fa-bag-shopping"></i><span class="badge-count js-cart-count" data-count="0">0</span></a><button type="button" class="mobile-toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button></div>
+  </div></div></header>
+  <div class="mobile-nav-overlay"></div>
+  <aside class="mobile-nav" aria-label="Mobile navigation"><div class="mobile-nav-header"><a class="brand" href="index.html"><svg class="brand-mark" viewBox="0 0 48 48" fill="none" aria-hidden="true" style="width:36px;height:36px;"><path d="M24 4C24 4 10 20.5 10 29.5C10 37.5081 16.268 44 24 44C31.732 44 38 37.5081 38 29.5C38 20.5 24 4 24 4Z" stroke="currentColor" stroke-width="1.8"/><path d="M24 18C24 18 17 27.2 17 32C17 36.2 20.134 39.5 24 39.5C27.866 39.5 31 36.2 31 32C31 27.2 24 18 24 18Z" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-width="1.2"/></svg><div class="brand-text"><span class="brand-name" style="font-size:22px;">AQUAÉ</span></div></a><button type="button" class="mobile-nav-close" aria-label="Close menu"><i class="fa-solid fa-xmark"></i></button></div><ul class="mobile-nav-list"><li><a href="index.html">Home</a></li><li><button type="button" class="mobile-dropdown-toggle">Shop <i class="fa-solid fa-chevron-down"></i></button><div class="mobile-submenu"><a href="products.html">All Products</a><a href="products.html?category=still">Still Water</a><a href="products.html?category=sparkling">Sparkling Water</a><a href="products.html?category=glass">Glass Editions</a><a href="products.html?category=gifts">Gift Sets</a></div></li><li><a href="about.html">Our Story</a></li><li><a href="blog.html">Journal</a></li><li><a href="contact.html">Contact</a></li><li><a href="faq.html">FAQ</a></li></ul><div class="mobile-nav-cta"><a class="btn btn-primary btn-block" href="products.html">Shop Collection</a></div></aside>
+  <div class="search-overlay" role="dialog" aria-modal="true" aria-label="Search"><div class="search-overlay-inner"><button type="button" class="search-overlay-close" aria-label="Close search"><i class="fa-solid fa-xmark"></i></button><span class="overline">Search</span><h2 class="section-title" style="margin-bottom:24px; font-size:clamp(28px,4vw,42px);">What are you looking for?</h2><form class="search-form-lg" action="search.html" method="get"><input type="text" name="q" placeholder="Search products, stories..." autocomplete="off"><button type="submit" aria-label="Search"><i class="fa-solid fa-arrow-right"></i></button></form></div></div>
+
+  <section class="page-hero" style="min-height:300px; padding:84px 0 64px;">
+    <div class="page-hero-bg"><img src="img/1797404306607.png" alt="Water splash"></div>
+    <div class="container">
+      <div class="page-hero-content">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="sep">/</span><span class="current">Search</span></nav>
+        <span class="overline">Search</span>
+        <h1 class="page-hero-title">Find what you're <span style="font-style:italic; font-weight:500; color:#2a6f8f;">looking for.</span></h1>
+        <p class="page-hero-text">Search products, journal articles, and pages across AQUAÉ.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container" style="max-width:980px;">
+      <form id="search-page-form" class="search-form-lg" style="margin-bottom:18px;">
+        <input type="text" id="search-page-input" name="q" placeholder="Search AQUAÉ..." autocomplete="off" aria-label="Search">
+        <button type="submit" aria-label="Search"><i class="fa-solid fa-arrow-right"></i></button>
+      </form>
+      <p id="search-meta" style="font-size:14px; color:var(--text-muted); margin-bottom:28px;"></p>
+      <div id="search-results">
+        <!-- Rendered by JS -->
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer"><div class="container"><div class="footer-grid"><div class="footer-brand"><a class="brand" href="index.html" aria-label="AQUAÉ home"><svg class="brand-mark" viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M24 4C24 4 10 20.5 10 29.5C10 37.5081 16.268 44 24 44C31.732 44 38 37.5081 38 29.5C38 20.5 24 4 24 4Z" stroke="currentColor" stroke-width="1.8"/><path d="M24 18C24 18 17 27.2 17 32C17 36.2 20.134 39.5 24 39.5C27.866 39.5 31 36.2 31 32C31 27.2 24 18 24 18Z" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-width="1.2"/></svg><div class="brand-text"><span class="brand-name">AQUAÉ</span><span class="brand-tagline">Natural Mineral Water</span></div></a><p>Premium natural mineral water, thoughtfully sourced and beautifully bottled for a purer everyday ritual.</p><div class="footer-social"><a href="https://www.instagram.com/" aria-label="Instagram" target="_blank" rel="noopener"><i class="fa-brands fa-instagram"></i></a><a href="https://www.facebook.com/" aria-label="Facebook" target="_blank" rel="noopener"><i class="fa-brands fa-facebook-f"></i></a><a href="https://www.pinterest.com/" aria-label="Pinterest" target="_blank" rel="noopener"><i class="fa-brands fa-pinterest-p"></i></a><a href="https://www.youtube.com/" aria-label="YouTube" target="_blank" rel="noopener"><i class="fa-brands fa-youtube"></i></a></div></div><div class="footer-col"><h4>Shop</h4><ul class="footer-links"><li><a href="products.html">All Products</a></li><li><a href="products.html?category=still">Still Water</a></li><li><a href="products.html?category=sparkling">Sparkling Water</a></li><li><a href="products.html?category=glass">Glass Editions</a></li><li><a href="products.html?category=gifts">Gift Sets</a></li></ul></div><div class="footer-col"><h4>Company</h4><ul class="footer-links"><li><a href="about.html">Our Story</a></li><li><a href="blog.html">Journal</a></li><li><a href="contact.html">Contact</a></li><li><a href="faq.html">FAQ</a></li></ul></div><div class="footer-col"><h4>Support</h4><ul class="footer-links"><li><a href="faq.html#shipping">Shipping &amp; Delivery</a></li><li><a href="faq.html#returns">Returns</a></li><li><a href="privacy-policy.html">Privacy Policy</a></li><li><a href="terms-and-conditions.html">Terms &amp; Conditions</a></li></ul></div><div class="footer-col footer-newsletter"><h4>Stay Refreshed</h4><p>Get AQUAÉ updates, offers, and wellness notes.</p><form class="footer-newsletter-form js-newsletter-form" novalidate><input type="email" name="email" placeholder="Email address" aria-label="Email address" required><button type="submit" aria-label="Subscribe"><i class="fa-solid fa-arrow-right"></i></button></form><p class="form-error" aria-live="polite"></p></div></div><div class="footer-bottom"><p class="footer-bottom-left">© <span class="js-year">2026</span> AQUAÉ. All rights reserved.</p><div class="footer-bottom-links"><a href="privacy-policy.html">Privacy Policy</a><a href="terms-and-conditions.html">Terms</a><a href="contact.html">Contact</a></div></div></div></footer>
+  <button class="back-to-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/cart.js"></script>
+  <script src="assets/js/pages.js"></script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <defs>
+    <style>.a{fill:none;stroke:#0a2f4a;stroke-width:1.8}.b{fill:#3aa7c9;fill-opacity:.18;stroke:#0a2f4a;stroke-width:1.2}</style>
+  </defs>
+  <path class="a" d="M24 4C24 4 10 20.5 10 29.5C10 37.5081 16.268 44 24 44C31.732 44 38 37.5081 38 29.5C38 20.5 24 4 24 4Z"/>
+  <path class="b" d="M24 18C24 18 17 27.2 17 32C17 36.2 20.134 39.5 24 39.5C27.866 39.5 31 36.2 31 32C31 27.2 24 18 24 18Z"/>
+</svg>

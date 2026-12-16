@@ -1,0 +1,311 @@
+/* ==========================================
+   AQUAÉ - Premium Water Brand Design System
+   ========================================== */
+:root {
+  /* Colors */
+  --deep-ocean: #0a2f4a;
+  --ocean: #123f5f;
+  --aqua: #3aa7c9;
+  --aqua-light: #8fd3e8;
+  --aqua-pale: #eaf7fb;
+  --mist: #f6fbfd;
+  --white: #ffffff;
+  --sand: #f7f8f6;
+  --text: #1f2d3a;
+  --text-muted: #637786;
+  --line: #dbe7ee;
+  --line-light: #eaf0f4;
+  --success: #2f9e7a;
+  --danger: #d96a5a;
+  --gold: #c9a86a;
+
+  /* Typography */
+  --font: 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-display: 'DM Sans', 'Manrope', sans-serif;
+
+  /* Spacing & layout */
+  --container: 1280px;
+  --transition: 0.35s cubic-bezier(0.25, 0.8, 0.25, 1);
+  --radius: 4px;
+  --radius-lg: 14px;
+  --shadow: 0 10px 40px rgba(10, 47, 74, 0.06);
+  --shadow-hover: 0 20px 50px rgba(10, 47, 74, 0.12);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font);
+  color: var(--text);
+  background: var(--white);
+  line-height: 1.7;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+  height: auto;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: color var(--transition);
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
+
+input, select, textarea {
+  font: inherit;
+  color: inherit;
+  border: 1px solid var(--line);
+  background: var(--white);
+  border-radius: var(--radius);
+  width: 100%;
+  padding: 14px 16px;
+  outline: none;
+  transition: border-color var(--transition), box-shadow var(--transition);
+}
+
+input:focus, select:focus, textarea:focus {
+  border-color: var(--aqua);
+  box-shadow: 0 0 0 3px rgba(58, 167, 201, 0.1);
+}
+
+textarea { resize: vertical; min-height: 140px; }
+
+table { border-collapse: collapse; width: 100%; }
+
+p, h1, h2, h3, h4, h5, h6 { margin: 0; }
+ul, ol { margin: 0; padding: 0; list-style: none; }
+
+.container {
+  width: min(100% - 48px, var(--container));
+  margin-inline: auto;
+}
+
+.section {
+  padding: 96px 0;
+}
+
+.section-sm { padding: 72px 0; }
+
+.section--mist { background: var(--mist); }
+.section--sand { background: var(--sand); }
+.section--ocean {
+  background: var(--deep-ocean);
+  color: var(--white);
+}
+
+.overline {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--aqua);
+  margin-bottom: 18px;
+}
+
+.overline::before {
+  content: '';
+  width: 32px;
+  height: 1px;
+  background: var(--aqua);
+}
+
+.overline--center::after {
+  content: '';
+  width: 32px;
+  height: 1px;
+  background: var(--aqua);
+}
+
+.overline--light { color: var(--aqua-light); }
+.overline--light::before, .overline--light::after { background: var(--aqua-light); }
+
+.section-heading {
+  margin-bottom: 56px;
+}
+
+.section-heading.center {
+  text-align: center;
+  max-width: 680px;
+  margin-inline: auto;
+  margin-bottom: 56px;
+}
+
+.section-heading.center .overline { justify-content: center; }
+
+.section-title {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 4.5vw, 3.25rem);
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  color: var(--deep-ocean);
+  font-weight: 600;
+  margin-bottom: 20px;
+  text-wrap: balance;
+}
+
+.section-title .serif {
+  font-style: italic;
+  font-weight: 500;
+  color: var(--ocean);
+}
+
+.section--ocean .section-title { color: var(--white); }
+.section--ocean .section-title .serif { color: var(--aqua-light); }
+
+.section-lead {
+  font-size: 17px;
+  color: var(--text-muted);
+  line-height: 1.85;
+  max-width: 640px;
+}
+
+.section-heading.center .section-lead { margin-inline: auto; }
+.section--ocean .section-lead { color: rgba(255,255,255,0.75); }
+
+.section-heading-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 32px;
+  margin-bottom: 56px;
+  flex-wrap: wrap;
+}
+
+.section-heading-row .section-heading { margin-bottom: 0; }
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 16px 34px;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  border-radius: var(--radius);
+  border: 1px solid transparent;
+  transition: all var(--transition);
+  white-space: nowrap;
+  position: relative;
+}
+
+.btn-primary {
+  background: var(--deep-ocean);
+  color: var(--white);
+  border-color: var(--deep-ocean);
+}
+.btn-primary:hover {
+  background: var(--ocean);
+  border-color: var(--ocean);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(10,47,74,0.18);
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--deep-ocean);
+  border-color: var(--deep-ocean);
+}
+.btn-outline:hover {
+  background: var(--deep-ocean);
+  color: var(--white);
+}
+
+.btn-white {
+  background: var(--white);
+  color: var(--deep-ocean);
+  border-color: var(--white);
+}
+.btn-white:hover {
+  background: transparent;
+  color: var(--white);
+}
+
+.btn-outline-white {
+  background: transparent;
+  color: var(--white);
+  border-color: rgba(255,255,255,0.6);
+}
+.btn-outline-white:hover {
+  background: var(--white);
+  color: var(--deep-ocean);
+  border-color: var(--white);
+}
+
+.btn-aqua {
+  background: var(--aqua);
+  color: var(--white);
+  border-color: var(--aqua);
+}
+.btn-aqua:hover { background: #2e93b3; border-color: #2e93b3; transform: translateY(-2px); }
+
+.btn-sm { padding: 12px 24px; font-size: 12px; }
+.btn-block { width: 100%; justify-content: center; }
+
+.text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--deep-ocean);
+  border-bottom: 1px solid rgba(10,47,74,0.25);
+  padding-bottom: 4px;
+  transition: all var(--transition);
+}
+.text-link:hover { color: var(--aqua); border-color: var(--aqua); gap: 14px; }
+.text-link i { font-size: 12px; transition: transform var(--transition); }
+.text-link:hover i { transform: translateX(4px); }
+
+/* Utility */
+.grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 48px; }
+.grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; }
+.grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; }
+.align-center { align-items: center; }
+.mb-0 { margin-bottom: 0 !important; }
+.mt-24 { margin-top: 24px; }
+.mt-40 { margin-top: 40px; }
+
+.badge {
+  display: inline-block;
+  padding: 6px 12px;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  background: var(--white);
+  color: var(--deep-ocean);
+  border-radius: 2px;
+}
+.badge--aqua { background: var(--aqua); color: #fff; }
+.badge--dark { background: var(--deep-ocean); color: #fff; }
+.badge--sale { background: #dceef4; color: var(--ocean); }
